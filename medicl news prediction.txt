@@ -1,0 +1,4 @@
+LSTM (Long Short-Term Memory)
+TF-IDF (Term Frequency-Inverse Document Frequency)
+Feature Selection (Manual/Stored)
+Text Preprocessing (Lemmatization, Stopword Removal)
